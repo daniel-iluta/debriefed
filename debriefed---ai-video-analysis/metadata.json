@@ -1,0 +1,9 @@
+
+{
+  "name": "Debriefed - AI Video Analysis",
+  "description": "A production-grade, attack-resistant SaaS that provides brutally honest AI feedback on short-form videos to help creators grow.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
